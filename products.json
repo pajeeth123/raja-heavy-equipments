@@ -1,0 +1,564 @@
+
+[
+  {
+    "name": "38mm Rock Bullet",
+    "category": "Pilling Tools",
+
+    "info": "Model: B47K22H, B47K19H & B47K18H",
+    "description": [
+      "Specialized tool designed for rock piling operations.",
+      "Suitable for piling and foundation construction applications.",
+      "Designed for use with compatible piling equipment."
+    ],
+    "application": [
+      "Used for drilling hard rock formations in construction and mining projects.",
+      "Suitable for drilling holes in rocky ground for piling and foundation applications.",
+      "Suitable for drilling in rock formations with compressive strength up to 70 MPa, depending on ground conditions and equipment specifications."
+    ],
+    "image": "images/bullet1.png"
+  },
+  {
+    "name": "25mm Rock Bullet",
+    "category": "Pilling Tools",
+    "info": "Model: C31",
+    "description": [
+      "Specialized rock drilling and piling tool.",
+      "Designed for foundation construction applications.",
+      "Compatible with suitable piling equipment."
+    ],
+    "application": [
+      "Used for drilling hard rock formations in construction and mining projects.",
+      "Suitable for drilling holes in rocky ground for piling and foundation applications.",
+      "Suitable for drilling in rock formations with compressive strength up to 50 MPa, depending on ground conditions and equipment specifications."
+    ],
+    "image": "images/bullet2.png"
+  },
+  {
+    "name": "19mm Rock Bullet",
+    "category": "Pilling Tools",
+    "info": "Model: C21",
+    "description": [
+      "Compact rock drilling tool for piling applications.",
+      "Designed for use with compatible drilling equipment.",
+      "Suitable for industrial foundation work."
+    ],
+    "application": [
+      "Used for drilling hard rock formations in erection and transmission projects.",
+      "Suitable for drilling holes in rocky ground for foundation applications.",
+      "Suitable for drilling in rock formations with compressive strength up to 40 MPa, depending on ground conditions and equipment specifications."
+    ],
+    "image": "images/bullet3.png"
+  },
+  {
+    "name": "Diaphram Cutter Bullet",
+    "category": "Pilling Tools",
+    "info": "Model: B55K22H",
+    "description": [
+      "Specialized cutter for diaphragm wall construction.",
+      "Designed for demanding foundation applications.",
+      "Manufactured for use with compatible equipment."
+    ],
+    "application": [
+     "Used for drilling hard rock formations in construction and mining projects.",
+     "Suitable for drilling holes in rocky ground forpiling and foundation applications.",
+     "Suitable for drilling in rock formations with compressive strength up to 90 MPa, depending on ground conditions and equipment specifications."
+    ],
+    "image": "images/cutter.png"
+  },
+  {
+    "name": "38mm Round Holder with Carbide Tip",
+    "category": "Pilling Tools",
+    "info": "Model: 78-95 Holder",
+    "description": [
+      "Round holder supplied with a carbide tip.",
+      "Designed for compatible drilling and piling systems.",
+      "Provides a replaceable tool holding arrangement."
+    ],
+    "application": [
+      "Provides stable support for holding drilling tools during rock drilling operations.",
+      "Helps maintain the required drilling angle for accurate and efficient drilling.",
+      "Used in foundation and piling applications to ensure proper tool positioning and alignment"
+    ],
+    "image": "images/holder2.png"
+  },
+  {
+    "name": "38mm Round Holder",
+    "category": "Pilling Tools",
+    "description": [
+      "Round holder for compatible piling equipment.",
+      "Designed to accommodate suitable tool components.",
+      "Industrial equipment replacement component."
+    ],
+    "application": [
+      "Provides stable support for holding drilling tools during rock drilling operations.",
+      "Helps maintain the required drilling angle for accurate and efficient drilling.",
+      "Used in foundation and piling applications to ensure proper tool positioning and alignment"
+    ],
+    "image": "images/holder3.png"
+  },
+  {
+    "name": "T25 Soil Teeth with Adaptor and Lock Pin",
+    "category": "Pilling Tools",
+    "info": "Model: T25",
+    "description": [
+      "Soil teeth supplied with an adaptor and lock pin.",
+      "Designed for compatible excavation equipment.",
+      "Replaceable tooth assembly for equipment maintenance."
+    ],
+    "application": [
+      "Used for efficient digging and removal of hard and compact soil.",
+      "Suitable for soil cutting and excavation in piling and foundation projects.",
+      "Designed for breaking and loosening dense soil during construction and excavation work."
+    ],
+    "image": "images/teeth1.png"
+  },
+  {
+    "name": "25RC10 Grab Teeth and 25RC12 Grab Teeth with Adaptor and Lock Pin",
+    "category": "Pilling Tools",
+    "info": "Model: 25RC10, 25RC12",
+    "description": [
+      "Grab teeth supplied with compatible adaptor and lock pin.",
+      "Designed for suitable excavation equipment.",
+      "Replaceable wear components."
+    ],
+    "application": [
+      "Used for gripping and collecting loose soil, sand, and excavated materials.",
+      "Suitable for removing soil and debris during piling and foundation work.",
+      "Designed for efficient handling of soil, gravel, and other loose materials in construction projects"
+    ],
+    "image": "images/teeth2.png"
+  },
+  {
+    "name": "V20 Soil Teeth with Adaptor and Lock Pin",
+    "category": "Pilling Tools",
+    "info": "Model: V20",
+    "description": [
+      "Soil teeth supplied with adaptor and lock pin.",
+      "Designed for compatible excavation systems.",
+      "Replaceable equipment wear component."
+    ],
+    "application": [
+      "Used for efficient digging and removal of hard and compact soil.",
+      "Suitable for soil cutting and excavation in piling and foundation projects.",
+      "Designed for breaking and loosening dense soil during construction and excavation work."
+    ],
+    "image": "images/teeth3.png"
+  },
+  {
+    "name": "BFZ80 Rock Soil Teeth with Adaptor and Clip",
+    "category": "Pilling Tools",
+    "info": "Model: BFZ80",
+    "description": [
+      "Rock soil teeth supplied with adaptor and clip.",
+      "Designed for compatible ground engagement equipment.",
+      "Replacement component for equipment assemblies."
+    ],
+    "application": [
+      "Used for drilling through hard and compact rock formations.",
+      "Suitable for borehole drilling in piling and deep foundation projects.",
+      "Designed for efficient rock excavation and drilling in demanding construction and mining applications."
+    ],
+    "image": "images/teeth4.png"
+  },
+  {
+    "name": "25S Soil Teeth with Adaptor and Lock Pin",
+    "category": "Pilling Tools",
+    "info": "Model: 25S",
+    "description": [
+      "Used for efficient digging and removal of hard and compact soil.",
+      "Suitable for soil cutting and excavation in piling and foundation projects.",
+      "Designed for breaking and loosening dense soil during construction and excavation work."
+    ],
+    "application": [
+      "Soil excavation.",
+      "Earthmoving projects.",
+      "Equipment maintenance."
+    ],
+    "image": "images/teeth5.png"
+  },
+  {
+    "name": "BA04 Weld Teeth",
+    "category": "Pilling Tools",
+    "info": "Model: BA04",
+    "description": [
+      "Weld-on tooth component for compatible equipment.",
+      "Designed for suitable ground engagement applications.",
+      "Replacement wear component."
+    ],
+    "application": [
+      "Suitable for borehole drilling in piling and deep foundation projects.",
+      "Designed for efficient rock excavation and drilling in demanding construction and mining applications.",
+      "Used for drilling through hard and compact rock formations."
+    ],
+    "image": "images/teeth6.png"
+  },
+  {
+    "name": "Hydrometer with Jar",
+    "category": "Pilling Tools",
+    "info": "Testing Equipment",
+    "description": [
+      "Hydrometer jar for suitable testing applications.",
+      "Designed to hold samples during measurement procedures.",
+      "Contact us for product specifications."
+    ],
+    "application": [
+      "Sample handling.",
+      "Testing applications.",
+      "Industrial and laboratory use."
+    ],
+    "image": "images/hydero.png"
+  },
+  {
+    "name": "Hydraulic Electro Valve 24V",
+    "category": "Pilling Tools",
+    "info": "Hydraulic Spares",
+    "description": [
+      "24V hydraulic electro valve component.",
+      "Designed for compatible hydraulic systems.",
+      "Confirm electrical and hydraulic compatibility before purchase."
+    ],
+    "application": [
+      "Regulates the flow of hydraulic oil within machinery and equipment.",
+      "Controls and maintains the required hydraulic pressure for safe operation.",
+      "Directs hydraulic fluid to different components to operate cylinders, motors, and other hydraulic systems."
+    ],
+    "image": "images/eletro.png"
+  },
+  {
+    "name": "Teflon Parts",
+    "category": "Pilling Tools",
+    "info": "Rotary Teflon",
+    "description": [
+      "Teflon components for compatible equipment.",
+      "Replacement parts for maintenance requirements.",
+      "Contact us for dimensions and specifications."
+    ],
+    "application": [
+      "Provides a low-friction surface for smooth movement between mechanical components.",
+      "Helps protect components from friction and surface wear.",
+      "Protects components exposed to corrosive chemicals and fluids."
+    ],
+    "image": "images/teflon.png"
+  },
+  {
+    "name": "Kelly Teflon",
+    "category": "Pilling Tools",
+    "info": "Rotary Teflon",
+    "description": [
+      "Teflon component for Kelly bar assemblies.",
+      "Designed for compatible piling equipment.",
+      "Replacement component for equipment maintenance."
+    ],
+    "application": [
+      "Provides a low-friction surface for smooth movement between mechanical components.",
+      "Helps protect components from friction and surface wear.",
+      "Protects components exposed to corrosive chemicals and fluids."
+    ],
+    "image": "images/kelly.png"
+  },
+  {
+    "name": "Kelly Teflon Small",
+    "category": "Pilling Tools",
+    "info": "Rotary Teflon",
+    "description": [
+      "Compact Teflon component for compatible Kelly assemblies.",
+      "Designed for equipment maintenance.",
+      "Contact us for size and compatibility details."
+    ],
+    "application": [
+      "Provides a low-friction surface for smooth movement between mechanical components.",
+      "Helps protect components from friction and surface wear.",
+      "Protects components exposed to corrosive chemicals and fluids."
+    ],
+    "image": "images/tfs.png"
+  },
+  {
+    "name": "Drilling Pilot",
+    "category": "Pilling Tools",
+    "info": "Pilot Holder",
+    "description": [
+      "Drilling pilot component for compatible equipment.",
+      "Designed for drilling and piling applications.",
+      "Contact us for technical specifications."
+    ],
+    "application": [
+      "Suitable for penetrating hard soil and rock formations in foundation and construction projects.",
+      "Improves hole positioning and reduces drilling deviation.",
+      "Supports initial penetration into rocky ground formations."
+    ],
+    "image": "images/dri.png"
+  },
+  {
+    "name": "Teflon Large",
+    "category": "Pilling Tools",
+    "info": "Rotary Teflon",
+    "description": [
+      "Large Teflon component for compatible equipment.",
+      "Replacement component for mechanical assemblies.",
+      "Contact us for dimensions and specifications."
+    ],
+    "application": [
+      "Provides a low-friction surface for smooth movement between mechanical components.",
+      "Helps protect components from friction and surface wear.",
+      "Protects components exposed to corrosive chemicals and fluids."
+    ],
+    "image": "images/tfl.png"
+  },
+  {
+    "name": "Drilling Pilot with Carbide",
+    "category": "Pilling Tools",
+    "info": "Pilot Holder",
+    "description": [
+      "Drilling pilot supplied with a carbide component.",
+      "Designed for compatible drilling equipment.",
+      "Contact us for technical details."
+    ],
+    "application": [
+      "Suitable for penetrating hard soil and rock formations in foundation and construction projects.",
+      "Improves hole positioning and reduces drilling deviation.",
+      "Supports initial penetration into rocky ground formations."
+    ],
+    "image": "images/dring.png"
+  },
+  {
+    "name": "Kelly Pin",
+    "category": "Pilling Tools",
+    "info": "Bucket Pin",
+    "description": [
+      "Pin component for compatible Kelly bar assemblies.",
+      "Designed for equipment connection requirements.",
+      "Replacement part for maintenance."
+    ],
+    "application": [
+      "Provides a low-friction surface for smooth movement between mechanical components.",
+      "Helps protect components from friction and surface wear.",
+      "Protects components exposed to corrosive chemicals and fluids."
+    ],
+    "image": "images/kellypin.png"
+  },
+  {
+    "name": "Spring Cotter Pin",
+    "category": "Pilling Tools",
+    "info": " Cotter Pin",
+    "description": [
+      "Spring cotter pin for compatible mechanical assemblies.",
+      "Designed for suitable retaining applications.",
+      "Replacement component for equipment maintenance."
+    ],
+    "application": [
+      "Provides a low-friction surface for smooth movement between mechanical components.",
+      "Helps protect components from friction and surface wear.",
+      "Protects components exposed to corrosive chemicals and fluids."
+    ],
+    "image": "images/spring.png"
+  },
+  {
+    "name": "Air Filter",
+    "category": "Filter Parts",
+    "info": "Filters",
+    "description": [
+      "Air filtration component for compatible machinery.",
+      "Designed to help filter incoming air.",
+      "Check equipment compatibility before ordering."
+    ],
+    "application": [
+      "Removes dust, dirt, and airborne particles from incoming air.",
+      "Prevents contaminants from entering the engine and damaging internal components.",
+      "Ensures clean airflow for efficient operation and improved machinery life."
+    ],
+    "image": "images/fliter_images/fil.png"
+  },
+  {
+    "name": "Drilling Filter",
+    "info": "Filters",
+    "category": "Filter Parts",
+    "description": [
+      "Filter component for compatible drilling equipment.",
+      "Designed for equipment filtration requirements.",
+      "Contact us for replacement specifications."
+    ],
+    "application": [
+      "Suitable for filtering drilling fluids in harsh environments.",
+      "Helps maintain optimal drilling performance and equipment longevity.",
+      "Reduces maintenance costs associated with contaminated drilling fluids."
+    ],
+    "image": "images/fliter_images/fil2.png"
+  },
+  {
+    "name": "Fuel Separator Filter",
+    "info": "Filters",
+    "category": "Filter Parts",
+    "description": [
+      "Fuel separator filter for compatible equipment.",
+      "Designed for fuel filtration systems.",
+      "Confirm the correct replacement specification."
+    ],
+    "application": [
+      "Suitable for filtering drilling fluids in harsh environments.",
+      "Helps maintain optimal drilling performance and equipment longevity.",
+      "Reduces maintenance costs associated with contaminated drilling fluids."
+    ],
+    "image": "images/fliter_images/fil3.png"
+  },
+  {
+    "name": "Primary Filter",
+    "info": "Filters",
+    "category": "Filter Parts",
+    "description": [
+      "Primary filtration component for compatible machinery.",
+      "Designed for equipment filtration systems.",
+      "Contact us for specifications."
+    ],
+    "application": [
+      "Suitable for filtering drilling fluids in harsh environments.",
+      "Helps maintain optimal drilling performance and equipment longevity.",
+      "Reduces maintenance costs associated with contaminated drilling fluids."
+    ],
+    "image": "images/fliter_images/fil4.png"
+  },
+  {
+    "name": "Filter Assembly",
+    "info": "Filters",
+    "category": "Filter Parts",
+    "description": [
+      "Filter assembly for compatible equipment.",
+      "Designed for filtration system maintenance.",
+      "Confirm dimensions and compatibility before ordering."
+    ],
+    "application": [
+      "Removes dust and impurities from incoming air in drilling equipment.",
+      "Prevents contaminants from entering critical machinery components.",
+      "Ensures clean airflow and supports efficient equipment performance and longer service life."
+    ],
+    "image": "images/fliter_images/fil5.png"
+  },
+  {
+    "name": "Hydraulic Filter",
+    "info": "Filters",
+    "category": "Filter Parts",
+    "description": [
+      "Hydraulic filter for compatible hydraulic systems.",
+      "Designed for hydraulic fluid filtration.",
+      "Contact us for replacement specifications."
+    ],
+    "application": [
+      "Protects hydraulic pumps, valves, and cylinders from damage caused by impurities.",
+      "Removes dirt, metal particles, and contaminants from hydraulic oil.",
+      "Maintains clean hydraulic fluid for smooth operation and improved equipment lifespan."
+    ],
+    "image": "images/fliter_images/fil6.png"
+  },
+  
+  {
+    "name": "Engine Oil",
+    "category": "Oil and Lubes",
+    "info": "Engine oil",
+    "description": [
+      "Engine oil product for suitable machinery.",
+      "Check the required grade and specification before use.",
+      "Contact us for availability."
+    ],
+    "application": [
+      "Suitable for diesel engines used in construction, mining, and earthmoving equipment.",
+      "Reduces friction and wear between moving engine components.",
+      "Provides reliable lubrication and engine protection under demanding operating conditions."
+    ],
+    "image": "images/fliter_images/oil.png"
+  },
+  {
+    "name": "Air Filter Set",
+    "category": "Filter Parts",
+    "info": "Model: AF-101",
+    "description": [
+      "Air filter set for compatible equipment.",
+      "Designed for air filtration maintenance.",
+      "Confirm the equipment model before ordering."
+    ],
+    "application": [
+      "Removes dust, dirt, and airborne particles from incoming air.",
+      "Prevents contaminants from entering the engine and damaging internal components.",
+      "Ensures clean airflow for efficient operation and improved machinery life."
+    ],
+    "image": "images/fliter_images/fil7.png"
+  },
+  {
+    "name": "Grease Dispenser",
+    "category": "Auto Parts",
+    "info": "Auto Parts",
+    "description": [
+      "Grease dispensing component for suitable equipment.",
+      "Designed for lubrication-related applications.",
+      "Contact us for product specifications."
+    ],
+    "application": [
+      "Dispenses grease to machine components for smooth and efficient operation..",
+      "Reduces friction and wear in bearings, joints, and moving parts.",
+      "Ensures consistent lubrication and helps extend the service life of heavy machinery."
+    ],
+    "image": "images/auto_imges/gr.png"
+  },
+  {
+    "name": "Grease Pump",
+    "category": "Auto Parts",
+    "info": "Auto Parts",
+    "description": [
+      "Grease pump component for compatible equipment.",
+      "Designed for grease delivery applications.",
+      "Contact us for specifications and availability."
+    ],
+    "application": [
+      "Dispenses grease to machine components for smooth and efficient operation..",
+      "Reduces friction and wear in bearings, joints, and moving parts.",
+      "Ensures consistent lubrication and helps extend the service life of heavy machinery."
+    ],
+    "image": "images/auto_imges/gr2.png"
+  },
+  {
+    "name": " EPL2 Lithium Grease ",
+    "category": "Oil and Lubes",
+    "info": "Grease",
+    "description": [
+      "Grease pump component for compatible equipment.",
+      "Designed for grease delivery applications.",
+      "Contact us for specifications and availability."
+    ],
+    "application": [
+      "Reduces friction and wear in bearings and rotating machinery components.",
+      "Suitable for lubricating joints, pins, bushings, and moving parts in construction machinery.",
+      "Protects metal components against rust, moisture, and wear during demanding operating conditions."
+    ],
+    "image": "images/fliter_images/oil_image/grease1.png"
+  },
+  {
+    "name": " Castrol EPL 2 Grease ",
+    "category": "Oil and Lubes",
+    "info": "Grease",
+    "description": [
+      "Grease pump component for compatible equipment.",
+      "Designed for grease delivery applications.",
+      "Contact us for specifications and availability."
+    ],
+    "application": [
+      "Reduces friction and wear in bearings and rotating machinery components.",
+      "Suitable for lubricating joints, pins, bushings, and moving parts in construction machinery.",
+      "Protects metal components against rust, moisture, and wear during demanding operating conditions."
+    ],
+    "image": "images/fliter_images/oil_image/grease2.png"
+  },
+  {
+    "name": " Engine Oil 15W40 ",
+    "category": "Oil and Lubes",
+    "info": "Engine oil",
+    "description": [
+      "Grease pump component for compatible equipment.",
+      "Designed for grease delivery applications.",
+      "Contact us for specifications and availability."
+    ],
+    "application": [
+      "Provides reliable lubrication and engine protection under demanding operating conditions.",
+      "Maintains optimal engine performance and extends engine life.",
+      "Suitable for use in diesel engines across various industrial and commercial applications."
+    ],
+    "image": "images/fliter_images/oil_image/grease3.png"
+  }
+]
