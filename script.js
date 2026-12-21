@@ -1,4 +1,3 @@
-
 // ==========================================
 // RAJA HEAVY EQUIPMENTS
 // COMPLETE WEBSITE JAVASCRIPT
@@ -84,6 +83,8 @@ function openImage(product) {
     if (!product || !imageDialog || !enlargedImage || !imageCaption) {
         return;
     }
+
+    setPhotoOnly(false);
 
     enlargedImage.src = product.image;
     enlargedImage.alt = product.name || "Product image";
@@ -494,6 +495,58 @@ function initializeRunningGallery() {
 
     console.log("Machinery image gallery initialized.");
 }
+
+// ==========================================
+// CLICK A PHOTO TO SEE IT LARGE
+// (moving gallery and service photos)
+// ==========================================
+
+const viewerContent = document.querySelector(".image-viewer-content");
+
+// true = show only the photo, false = normal product popup
+function setPhotoOnly(photoOnly) {
+    if (!viewerContent || !imageCaption) return;
+
+    imageCaption.hidden = photoOnly;
+    viewerContent.style.gridTemplateColumns = photoOnly ? "1fr" : "";
+}
+
+function openPhoto(photo) {
+    if (!imageDialog || !enlargedImage) return;
+
+    setPhotoOnly(true);
+    enlargedImage.src = photo.src;
+    enlargedImage.alt = photo.alt;
+
+    if (!imageDialog.open) {
+        imageDialog.showModal();
+    }
+}
+
+// one listener also covers the duplicated gallery images
+document.addEventListener("click", function (event) {
+    const photo = event.target.closest(
+        ".running-image img, .service-photos img"
+    );
+
+    if (photo) {
+        openPhoto(photo);
+    }
+});
+
+// keyboard users can open service photos too
+document.querySelectorAll(".service-photos img").forEach(photo => {
+    photo.tabIndex = 0;
+    photo.setAttribute("role", "button");
+    photo.style.cursor = "zoom-in";
+
+    photo.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openPhoto(photo);
+        }
+    });
+});
 
 // ==========================================
 // START WEBSITE

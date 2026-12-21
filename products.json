@@ -84,6 +84,7 @@
   {
     "name": "38mm Round Holder",
     "category": "Pilling Tools",
+    "info": "Model: 78-95 Holder",
     "description": [
       "Round holder for compatible piling equipment.",
       "Designed to accommodate suitable tool components.",
@@ -560,5 +561,37 @@
       "Suitable for use in diesel engines across various industrial and commercial applications."
     ],
     "image": "images/fliter_images/oil_image/grease3.png"
+  },
+   {
+    "name": "Under Carriage Parts",
+    "category": "Auto Parts",
+    "info": "Auto Parts",
+    "description": [
+      "Heavy-duty undercarriage component designed to support and distribute machine weight.",
+      "Provides stability and smooth movement during heavy-duty drilling and piling operations.",
+      "Built for durability and reliable performance in tough working conditions."
+    ],
+    "application": [
+      "Used in piling and drilling equipment for supporting machine movement.",
+      "Provides stability while operating on uneven and rough terrain.",
+      "Helps distribute equipment weight and ensures smooth machine mobility."
+    ],
+    "image": "images/auto_imges/gr3.png"
+  },
+  {
+    "name": "Auto Parts",
+    "category": "Auto Parts",
+    "info": "Auto Parts",
+    "description": [
+      "Wide range of electrical and hydraulic components designed for heavy machinery and drilling equipment.",
+      "- Includes switches, sensors, gauges, solenoid valves, filters, pumps, motors, relays and lighting components.",
+      "Manufactured for reliable operation, durability and efficient machine performance."
+    ],
+    "application": [
+      "Used in drilling rigs, piling machines and heavy construction equipment.",
+      "Supports hydraulic pressure control, electrical switching and machine operation.",
+      "Ensures reliable power transmission, fluid flow control and equipment safety."
+    ],
+    "image": "images/auto_imges/gr4.png"
   }
 ]

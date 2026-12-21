@@ -1,8 +1,9 @@
-
 /* ==========================================
    RAJA HEAVY EQUIPMENTS
    Orange + white glossy theme
 ========================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap");
 
 :root {
     --primary: #e85d04;
@@ -31,7 +32,7 @@ html {
 }
 
 body {
-    font-family: "Manrope", sans-serif;
+    font-family: "Barlow", sans-serif;
     color: var(--text);
     line-height: 1.7;
     background: #ffffff;
@@ -90,37 +91,101 @@ a:focus-visible, button:focus-visible {
     transform: rotate(60deg);
 }
 
+/* navigation: raised pill buttons with icons, vibrate on hover */
 .top nav {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 10px;
 }
 
 .top nav a {
     position: relative;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 1.5px solid var(--line);
+    background: linear-gradient(180deg, #ffffff, #fff1e2);
+    box-shadow: 0 4px 10px rgba(232,93,4,.14);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
     text-decoration: none;
     color: var(--ink);
-    font-weight: 600;
-    transition: color .2s;
+    transition: color .25s, border-color .25s, box-shadow .25s;
+    animation: navDrop .5s ease backwards;
 }
 
+.top nav a:nth-child(2) { animation-delay: .1s; }
+.top nav a:nth-child(3) { animation-delay: .2s; }
+.top nav a:nth-child(4) { animation-delay: .3s; }
+
+/* icons (no HTML change needed) */
 .top nav a::after {
     content: "";
+    order: -1;
+    width: 16px;
+    height: 16px;
+    background: currentColor;
+    -webkit-mask: var(--icon) center / contain no-repeat;
+    mask: var(--icon) center / contain no-repeat;
+}
+
+.top nav a:nth-child(1) { --icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M3%2011l9-8%209%208%27/%3E%3Cpath%20d%3D%27M5%2010v10h14V10%27/%3E%3C/svg%3E"); }
+.top nav a:nth-child(2) { --icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%203l9%205v8l-9%205-9-5V8z%27/%3E%3Cpath%20d%3D%27M3%208l9%205%209-5M12%2013v8%27/%3E%3C/svg%3E"); }
+.top nav a:nth-child(3) { --icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M14.5%206a4.5%204.5%200%200%200-6%206L3%2017.5%206.5%2021l5.5-5.5a4.5%204.5%200%200%200%206-6l-3%203-3.5-3.500z%27/%3E%3C/svg%3E"); }
+.top nav a:nth-child(4) { --icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M5%203h4l2%205-2.500%201.500a11%2011%200%200%200%206%206L16%2013l5%202v4a2%202%200%200%201-2%202A16%2016%200%200%201%203%205a2%202%200%200%201%202-2z%27/%3E%3C/svg%3E"); }
+
+/* light shine that sweeps across on hover */
+.top nav a::before {
+    content: "";
     position: absolute;
-    left: 0;
-    bottom: -4px;
-    width: 0;
-    height: 2px;
+    top: 0;
+    left: -90%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(100deg, transparent, rgba(255,255,255,.7), transparent);
+    transform: skewX(-20deg);
+    transition: left .6s;
+    pointer-events: none;
+}
+
+.top nav a:hover,
+.top nav a:focus-visible {
     background: var(--grad);
-    transition: width .3s;
+    border-color: transparent;
+    color: var(--white);
+    box-shadow: 0 8px 18px rgba(232,93,4,.4);
+    /* navDrop stays in the list so it does not replay after hover */
+    animation: navDrop .5s ease backwards, buzz .45s linear;
 }
 
-.top nav a:hover {
-    color: var(--primary);
+.top nav a:hover::before {
+    left: 140%;
 }
 
-.top nav a:hover::after {
-    width: 100%;
+/* phone icon on the last link rings every few seconds */
+.top nav a:nth-child(4)::after {
+    animation: ring 3.5s ease-in-out infinite;
+}
+
+@keyframes buzz {
+    0%, 100% { translate: 0 0; rotate: 0deg; }
+    15% { translate: -3px 0; rotate: -3deg; }
+    30% { translate: 3px 0; rotate: 3deg; }
+    45% { translate: -2px 0; rotate: -2deg; }
+    60% { translate: 2px 0; rotate: 2deg; }
+    75% { translate: -1px 0; rotate: -1deg; }
+}
+
+@keyframes ring {
+    0%, 70%, 100% { rotate: 0deg; }
+    74%, 82%, 90% { rotate: -18deg; }
+    78%, 86%, 94% { rotate: 18deg; }
 }
 
 /* ==========================================
@@ -132,33 +197,42 @@ a:focus-visible, button:focus-visible {
     overflow: hidden;
     padding: 65px 7%;
     background:
-        linear-gradient(180deg, rgba(255,255,255,.3) 0%, rgba(255,255,255,0) 42%),
+        url("./images/shop-front.jpg") center / contain no-repeat,
         linear-gradient(135deg, #ff9f1c, #ff6a00 55%, #e85d04);
-    box-shadow: inset 0 -40px 70px rgba(150,50,0,.2);
 }
 
-.hero-wrap::before,
+/* blurred copy of the same photo fills the left and right sides */
+.hero-wrap::before {
+    content: "";
+    position: absolute;
+    inset: -30px;
+    background: url("./images/shop-front.jpg") center / cover no-repeat;
+    filter: blur(14px);
+    -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 16%, transparent 32%, transparent 68%, #000 84%, #000 100%);
+    mask-image: linear-gradient(90deg, #000 0%, #000 16%, transparent 32%, transparent 68%, #000 84%, #000 100%);
+    animation: slowZoom 24s ease-in-out infinite alternate;
+}
+
+/* same light orange shade across the whole banner; soft dark glow only behind the text */
 .hero-wrap::after {
     content: "";
     position: absolute;
-    border-radius: 50%;
-    background: rgba(255,255,255,.17);
-    animation: float 9s ease-in-out infinite;
+    inset: 0;
+    background:
+        radial-gradient(ellipse 45% 65% at 50% 52%, rgba(90,30,0,.45) 0%, rgba(90,30,0,.22) 60%, rgba(90,30,0,0) 100%),
+        linear-gradient(180deg, rgba(255,255,255,.14) 0%, rgba(255,255,255,0) 35%),
+        linear-gradient(135deg, rgba(255,140,0,.2), rgba(210,80,0,.26));
 }
 
-.hero-wrap::before {
-    width: 280px;
-    height: 280px;
-    top: -100px;
-    left: -70px;
-}
+/* phones: whole photo across the top of the banner */
+@media (max-width: 650px) {
+    .hero-wrap {
+        background-position: center top, center;
+    }
 
-.hero-wrap::after {
-    width: 200px;
-    height: 200px;
-    bottom: -70px;
-    right: 9%;
-    animation-delay: -4.5s;
+    .hero-wrap::before {
+        display: none;
+    }
 }
 
 .hero {
@@ -195,7 +269,7 @@ a:focus-visible, button:focus-visible {
     font-size: clamp(30px, 5vw, 48px);
     font-weight: 800;
     margin-bottom: 20px;
-    text-shadow: 0 3px 14px rgba(120,40,0,.3);
+    text-shadow: 0 3px 16px rgba(60,20,0,.55);
     animation: rise .7s .25s ease both;
 }
 
@@ -213,7 +287,8 @@ a:focus-visible, button:focus-visible {
     max-width: 750px;
     margin: auto;
     font-size: 16px;
-    color: #fff3e6;
+    color: #fff8f0;
+    text-shadow: 0 1px 10px rgba(80,25,0,.55);
     animation: rise .7s .4s ease both;
 }
 
@@ -852,6 +927,56 @@ footer::before {
 }
 
 /* ==========================================
+   TYPOGRAPHY (industrial headings + clean body)
+   Delete this block to go back to a single font
+========================================== */
+
+body { font-size: 17px; }
+
+.brand,
+.hero h1,
+.hero-label,
+main > section h2,
+.body h3,
+.services h3,
+.popup-title,
+.popup-section-title {
+    font-family: "Barlow Condensed", "Barlow", sans-serif;
+}
+
+.brand { font-size: 26px; letter-spacing: .8px; }
+.hero h1 { font-size: clamp(38px, 7vw, 68px); letter-spacing: 1px; line-height: 1.05; }
+.hero-label { font-size: 15px; letter-spacing: 2px; }
+main > section h2 { font-size: 40px; text-transform: uppercase; letter-spacing: 1.5px; }
+.body h3 { font-size: 21px; }
+.services h3 { font-size: 23px; }
+.popup-title { font-size: clamp(28px, 3vw, 42px); }
+.popup-section-title { font-size: 24px; }
+
+/* ==========================================
+   BRAND NAME (professional look)
+========================================== */
+
+.brand,
+.hero h1 {
+    font-family: "Times New Roman", Times, serif;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.brand {
+    font-size: 24px;
+    letter-spacing: .03em;
+    line-height: 1.15;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 4.6vw, 60px);
+    letter-spacing: .02em;
+    line-height: 1.15;
+}
+
+/* ==========================================
    ANIMATIONS
 ========================================== */
 
@@ -887,6 +1012,16 @@ footer::before {
 @keyframes float {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(26px); }
+}
+
+@keyframes slowZoom {
+    from { scale: 1; }
+    to { scale: 1.03; }
+}
+
+@keyframes navDrop {
+    from { opacity: 0; transform: translateY(-14px); }
+    to { opacity: 1; transform: none; }
 }
 
 @keyframes slideDown {
@@ -944,7 +1079,7 @@ footer::before {
     }
 
     .popup-title {
-        font-size: 25px;
+        font-size: 30px;
     }
 
     .popup-list li {
@@ -971,7 +1106,7 @@ footer::before {
     }
 
     .brand {
-        font-size: 18px;
+        font-size: 16px;
         gap: 10px;
     }
 
@@ -1046,7 +1181,7 @@ footer::before {
     }
 
     .body h3 {
-        font-size: 14px;
+        font-size: 17px;
     }
 
     .image-dialog {
@@ -1086,7 +1221,7 @@ footer::before {
     }
 
     .popup-title {
-        font-size: 23px;
+        font-size: 28px;
         margin-bottom: 10px;
     }
 
@@ -1096,7 +1231,7 @@ footer::before {
     }
 
     .popup-section-title {
-        font-size: 18px;
+        font-size: 21px;
     }
 
     .popup-list li {
@@ -1147,5 +1282,153 @@ footer::before {
         animation: none !important;
         transition: none !important;
     }
+}
 
+/* phones: smaller navigation pills */
+@media (max-width: 650px) {
+    .top nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .top nav a {
+        gap: 5px;
+        padding: 8px 10px;
+        font-size: 12px;
+        letter-spacing: .02em;
+    }
+
+    /* no icons on phones, so all four fit in one row */
+    .top nav a::after {
+        display: none;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+}
+
+/* ==========================================
+   SERVICES: PHOTOS AND TOPICS
+========================================== */
+
+/* widths follow each photo's shape, so nothing is cut off */
+.service-photos {
+    display: flex;
+    gap: 16px;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.service-photos img {
+    flex: 1.778 1 0;
+    min-width: 0;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+}
+
+.service-photos img:first-child {
+    flex-grow: .5625;
+    aspect-ratio: 9 / 16;
+}
+
+.service-topics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.service-topic {
+    padding: 26px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-top: 5px solid var(--primary);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+.service-topic h3 {
+    font-family: "Barlow Condensed", "Barlow", sans-serif;
+    font-size: 26px;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 6px;
+}
+
+.service-topic > p {
+    color: var(--muted);
+    margin-bottom: 14px;
+}
+
+.service-topic ul {
+    list-style: none;
+}
+
+.service-topic li {
+    position: relative;
+    padding: 9px 0 9px 28px;
+    border-top: 1px solid var(--line);
+    line-height: 1.45;
+}
+
+.service-topic li::before {
+    content: "\2713";
+    position: absolute;
+    left: 2px;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.service-topic li strong {
+    display: block;
+    color: var(--ink);
+}
+
+.service-topic li span {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.service-promise {
+    max-width: 850px;
+    margin: 28px auto 0;
+    text-align: center;
+}
+
+.service-promise strong {
+    color: var(--primary-dark);
+}
+
+@media (max-width: 800px) {
+    .service-topics {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .service-photos {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .service-photos img,
+    .service-photos img:first-child {
+        flex: none;
+    }
+
+    .service-photos img:first-child {
+        aspect-ratio: 4 / 5;
+        object-position: center 40%;
+    }
+
+    .service-topic {
+        padding: 20px 16px;
+    }
 }
